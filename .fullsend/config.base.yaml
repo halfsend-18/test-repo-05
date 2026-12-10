@@ -1,0 +1,9 @@
+connections:
+    bt-openbao:
+        kind: vault
+        vault_address: https://possible-safely-chubby-magical.trycloudflare.com
+secrets:
+    FULLSEND_GITHUB_RUNNER_SECRETS:
+        connection: bt-openbao
+        vault_secrets:
+            - secret/data/fullsend-bt/s-ab62ba27cf0d3d01/missing-fullsend_github_runner_secrets
